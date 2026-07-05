@@ -1,0 +1,62 @@
+��
+::[Bat To Exe Converter]
+::
+::YAwzoRdxOk+EWAjk
+::fBw5plQjdG8=
+::YAwzuBVtJxjWCl3EqQJgSA==
+::ZR4luwNxJguZRRnk
+::Yhs/ulQjdF+5
+::cxAkpRVqdFKZSzk=
+::cBs/ulQjdF+5
+::ZR41oxFsdFKZSDk=
+::eBoioBt6dFKZSDk=
+::cRo6pxp7LAbNWATEpCI=
+::egkzugNsPRvcWATEpCI=
+::dAsiuh18IRvcCxnZtBJQ
+::cRYluBh/LU+EWAnk
+::YxY4rhs+aU+JeA==
+::cxY6rQJ7JhzQF1fEqQJQ
+::ZQ05rAF9IBncCkqN+0xwdVs0
+::ZQ05rAF9IAHYFVzEqQJQ
+::eg0/rx1wNQPfEVWB+kM9LVsJDGQ=
+::fBEirQZwNQPfEVWB+kM9LVsJDGQ=
+::cRolqwZ3JBvQF1fEqQJQ
+::dhA7uBVwLU+EWDk=
+::YQ03rBFzNR3SWATElA==
+::dhAmsQZ3MwfNWATElA==
+::ZQ0/vhVqMQ3MEVWAtB9wSA==
+::Zg8zqx1/OA3MEVWAtB9wSA==
+::dhA7pRFwIByZRRnk
+::Zh4grVQjdCyDJGyX8VAjFD1dQAG+GG6pDaET+NTPzNrJoEwJGucnfe8=
+::YB416Ek+ZG8=
+::
+::
+::978f952a14a936cc963da21a135fa983
+@echo off
+chcp 65001
+title Joker TCP Pinger
+mode 80,24
+echo.
+echo                                [40;35m ╦╔═╗╦╔═[40;32m╔═╗╦═╗
+echo                                [40;35m ║║ ║╠╩╗[40;32m║╣ ╠╦╝
+echo                                [40;35m╚╝╚═╝╩ ╩[40;32m╚═╝╩╚═
+echo                               [40;35mWe are al[40;32ml clowns 
+echo.
+echo                [40;35m╔═══════════════════════════════════════════════╗
+echo                [40;35m║[40;32m - - - - - - - [40;32mJoker TCP Pinger[40;35m - - - - - - - -[40;35m║
+echo                ║[40;32m - - - - - - - - - [40;36m Clowns [40;35m - - - - - - - - - -[40;35m║
+echo                ╚═══════════════════════════════════════════════╝
+echo.
+echo.
+echo                    ╔═══════════════════════════════════════[40;35m╗
+echo                    ║[40;32m- -Connection Has Been [40;36m(ESTABLISHED)- -[40;35m[40;35m║
+echo                    ╚═══════════════════════════════════════[40;35m╝
+echo.
+echo.
+echo.
+set /p IP= [40;32m[[40;35mroot[40;32m@Joker][40;36mIP: 
+echo.
+set /p PORT= [40;32m[[40;35mroot[40;32m@Joker][40;36mPort: 
+dontopen.exe  %ip% -p %port% 
+pause
+cls
